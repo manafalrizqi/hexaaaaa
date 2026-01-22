@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Hexagon</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="flex flex-col min-h-screen bg-gray-50">
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-white shadow-md z-50">
+    <div class="container mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="index.html" class="text-2xl font-bold text-gray-800 flex items-center">
+        <img src="ChatGPT Image 10 Sep 2025, 19.11.40.png" alt="Logo" class="w-8 h-8 mr-2">
+        Hexagon
+      </a>
+      <div class="hidden md:flex space-x-8">
+        <a href="index.html" class="text-gray-700 hover:text-blue-800">Home</a>
+        <a href="about.html" class="text-gray-700 hover:text-blue-800">About</a>
+        <a href="contact.html" class="text-blue-800 font-semibold">Contact</a>
+      </div>
+      <button id="mobile-menu-button" class="md:hidden text-gray-700">
+        <i class="fas fa-bars text-2xl"></i>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+      <a href="index.html" class="block py-2 text-gray-700 hover:text-blue-800">Home</a>
+      <a href="about.html" class="block py-2 text-gray-700 hover:text-blue-800">About</a>
+      <a href="contact.html" class="block py-2 text-blue-800 font-semibold">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="flex-grow">
+    <!-- Contact Section -->
+    <section class="pt-28 pb-20">
+      <div class="container mx-auto px-6">
+        <h1 class="text-4xl font-bold text-center text-gray-800 mb-12">Hubungi Kami</h1>
+        <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+          
+          <!-- Info Kontak -->
+          <div class="space-y-6">
+            <h2 class="text-2xl font-semibold text-gray-800">Informasi Kontak</h2>
+            <p class="text-gray-600">Jangan ragu untuk menghubungi kami melalui kontak di bawah ini atau kirim pesan lewat form.</p>
+            <div class="space-y-4">
+              <div class="flex items-center">
+                <i class="fas fa-map-marker-alt text-blue-800 text-xl w-8"></i>
+                <span class="text-gray-700">Jl. Contoh No. 123, Jakarta Pusat</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-phone text-blue-800 text-xl w-8"></i>
+                <span class="text-gray-700">+62 85852821895</span>
+              </div>
+              <div class="flex items-center">
+                <i class="fas fa-envelope text-blue-800 text-xl w-8"></i>
+                <span class="text-gray-700">support@hexagon.com</span>
+              </div>
+            </div>
+
+            <!-- Sosial Media -->
+            <div class="mt-8">
+              <h3 class="text-lg font-semibold mb-3">Ikuti Kami</h3>
+              <div class="flex space-x-4">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/hexa.official6/" target="_blank"
+                   class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 text-white shadow-lg transform transition duration-300 hover:scale-110 hover:shadow-2xl">
+                  <i class="fab fa-instagram text-lg"></i>
+                </a>
+                <!-- WhatsApp -->
+                <a href="https://wa.me/6285852821895" target="_blank"
+                   class="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-r from-green-400 to-green-600 text-white shadow-lg transform transition duration-300 hover:scale-110 hover:shadow-2xl">
+                  <i class="fab fa-whatsapp text-lg"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Form Kontak -->
+          <div>
+            <form id="contact-form" class="space-y-4 bg-white shadow-lg rounded-lg p-6">
+              <input type="text" placeholder="Nama Lengkap" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-800" required>
+              <input type="email" placeholder="Email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-800" required>
+              <textarea rows="5" placeholder="Pesan Anda" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-blue-800" required></textarea>
+              <button type="submit" class="w-full bg-blue-800 text-white py-3 rounded-lg font-semibold hover:bg-blue-900 transition">
+                Kirim Pesan
+              </button>
+            </form>
+            <div id="form-message" class="mt-4 hidden"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-gray-900 via-gray-800 to-gray-900 text-gray-300 mt-16">
+    <div class="container mx-auto px-6 py-10">
+      <div class="flex flex-col md:flex-row justify-between items-center md:items-start gap-8">
+        
+        <!-- Logo dan deskripsi -->
+        <div class="text-center md:text-left">
+          <a href="index.html" class="flex items-center justify-center md:justify-start space-x-2 mb-3">
+            <img src="ChatGPT Image 10 Sep 2025, 19.11.40.png" alt="Logo" class="w-8 h-8">
+            <span class="text-xl font-semibold text-white">Hexagon</span>
+          </a>
+          <p class="text-sm text-gray-400 max-w-xs">
+            Membangun koneksi dan solusi digital yang inovatif untuk masa depan yang lebih baik.
+          </p>
+        </div>
+
+        <!-- Navigasi cepat -->
+        <div class="text-center md:text-left">
+          <h3 class="text-white font-semibold mb-3">Navigasi</h3>
+          <ul class="space-y-2 text-sm">
+            <li><a href="index.html" class="hover:text-white transition">Home</a></li>
+            <li><a href="about.html" class="hover:text-white transition">About</a></li>
+            <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Sosial media -->
+        <div class="text-center md:text-left">
+          <h3 class="text-white font-semibold mb-3">Ikuti Kami</h3>
+          <div class="flex justify-center md:justify-start space-x-4">
+            <a href="https://www.instagram.com/hexa.official6/" target="_blank"
+               class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-r from-pink-500 via-red-500 to-yellow-500 text-white hover:scale-110 transform transition">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/6285852821895" target="_blank"
+               class="w-10 h-10 flex items-center justify-center rounded-full bg-gradient-to-r from-green-400 to-green-600 text-white hover:scale-110 transform transition">
+              <i class="fab fa-whatsapp"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="border-t border-gray-700 mt-8 pt-4 text-center text-sm text-gray-400">
+        © 2025 <span class="font-semibold text-white">Hexagon</span>. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script>
+    // Mobile menu toggle
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuButton.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Form handler
+    const contactForm = document.getElementById('contact-form');
+    const formMessage = document.getElementById('form-message');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      formMessage.className = "mt-4 p-4 bg-green-100 text-green-700 rounded-lg";
+      formMessage.textContent = "Terima kasih! Pesan Anda berhasil dikirim.";
+      formMessage.classList.remove("hidden");
+      contactForm.reset();
+      setTimeout(() => {
+        formMessage.classList.add("hidden");
+      }, 5000);
+    });
+  </script>
+
+</body>
+</html>
